@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+
+# Model files / large binaries
+bert_model/
+model.pkl
+vectorizer.pkl
+
+# Dataset files
+Fake.csv
+True.csv
+
+# Streamlit & training artifacts
+results/
+logs/
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
